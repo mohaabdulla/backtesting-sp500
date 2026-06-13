@@ -1,0 +1,9 @@
+Detected price outliers from the project dataset.
+External cross-check source: Yahoo Finance chart endpoint.
+Fields: ticker, date, dataset_price, external_close, external_adjusted_close
+
+DHR, 2000-12-12, 0, 11.4155, 6.74909
+KIM, 2000-12-12, 0, 14.1042, 4.0232
+STT, 2000-12-12, 0, 65.51, 40.067
+SYY, 2000-12-12, 0, 26.25, 13.5621
+SIRI, 2009-02-11, 0.0589865, 0.6, 0.47193

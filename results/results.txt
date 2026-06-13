@@ -1,0 +1,16 @@
+Backtesting results
+===================
+
+Start date: 2001-12-31
+End date: 2014-11-30
+Number of months: 156
+
+Stock Picking 20 Strategy
+Total PnL: $66.0557
+Total return: 330.2785%
+Maximum drawdown (PnL): $-17.4807
+
+S&P 500 Benchmark ($20 monthly allocation)
+Total PnL: $14.7949
+Total return: 73.9746%
+Maximum drawdown (PnL): $-14.0560
